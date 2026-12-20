@@ -21,3 +21,4 @@ print("Sum of list items:", total)
 
 
 ## Result
+program has been executed successfully
